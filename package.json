@@ -1,0 +1,19 @@
+{
+  "name": "user-management-api",
+  "version": "1.0.0",
+  "description": "microservicio para administrar usuarios",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AilinHerrero/user-management-api.git"
+  },
+  "author": "Ailin Herrero",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AilinHerrero/user-management-api/issues"
+  },
+  "homepage": "https://github.com/AilinHerrero/user-management-api#readme"
+}
