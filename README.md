@@ -1,2 +1,2 @@
 # user-management-api
-Microservicio para administrar usuarios
+Microservicio ABM para administración de usuarios
